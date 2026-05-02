@@ -1,0 +1,24 @@
+Service: Authentication Service
+Issue: Access Denied
+Cause: User does not have required role or token expired
+Resolution: Verify user role in IAM and regenerate token
+
+Service: Payment Gateway
+Issue: Transaction Failure
+Cause: Timeout between service and bank API
+Resolution: Check API latency and retry mechanism
+
+Service: User Service
+Issue: Account Locked
+Cause: Multiple failed login attempts
+Resolution: Unlock account via admin portal or wait 30 minutes
+
+Service: Notification Service
+Issue: Emails not sent
+Cause: SMTP server unreachable
+Resolution: Check SMTP configuration and network connectivity
+
+Service: Database
+Issue: High Latency
+Cause: Missing index or heavy queries
+Resolution: Optimize queries and add indexes
